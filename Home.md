@@ -74,7 +74,7 @@ Kaikki vaihtoehdot mahdollisia kaikille ryhmille TTV15S1, S2, S3, S4. S5  ja S6
 
 | Vaihtoehdot | Tunnit ma 14:15 – 16:45  ja ti 14:15 – 16:45 | Tila | Ilmoittaudu toteutukseen |
 |:-:|:-:|:-:|:-:|
-| viikot 35-41 (28.8. – 13.10. ) | [Analyyttinen geometria] (https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0350&knro=&ark=&lan=f), kontaktiopetus, opettaja Pekka Varis | D405 | TTZM0350.7S0V1 |
+| viikot 35-41 (28.8. – 13.10. ) | [Analyyttinen geometria](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0350&knro=&ark=&lan=f), kontaktiopetus, opettaja Pekka Varis | D405 | TTZM0350.7S0V1 |
 | Mediatekniikka  | x | x | |
 | Ohjelmistotekniikka  | x | x | |
 | Tietoverkkotekniikka  | | x | x |
