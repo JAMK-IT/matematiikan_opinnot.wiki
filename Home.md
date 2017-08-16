@@ -28,9 +28,7 @@ Ryhmille TTV15S1, S2, S3, S4, S5 ja S6  on opetussuunnitelmassa suunniteltu yksi
 
 ### Mitä voit opiskella syksyllä 2017?
 
-Alla on koottuna syksyn 2017 sovelletun matematiikan tarjonta. 
-
-Näet taulukoista myös menneen kevään 2017 ja ensi kevään 2018 tarjonnan, jotta voit suunnitella, miten aikataulutat omat valintasi.
+Alla on koottuna syksyn 2017 sovelletun matematiikan tarjonta. Näet taulukoista myös menneen kevään 2017 ja ensi kevään 2018 tarjonnan, jotta voit suunnitella, miten aikataulutat omat valintasi.
 
 Sinulle riittää siis yksi sovelletun matematiikan opintojakso syksyllä, mutta saat opiskella enemmänkin, jos aikataulu sen sallii. 
 
