@@ -1,11 +1,16 @@
-Welcome to the matematiikan_opinnot wiki!
+## # Tällä sivulla on kootusti infoa matematiikan tukitoimista ja sovelletun matematiikan opintojaksojen toteutuksesta
 
-![](http://www.geo-lehti.fi/thumbs/full/05/69/00/sika-6905.jg)
+1. Matematiikan tuki = LUMA-tupa
 
-| Testi | Testi2 | Testi3 |
-|:-:|:-:|:-:|
-| A | [uusi linkki](http://mtv3.fi) | |
-| B | | |
-| C | | |
-| D | | |
-| E | | |
+LUMA-tuvassa voi suorittaa sellaisia rästiopintoja matematiikassa ja fysiikassa, joita ei kyseisenä lukukautena luennoida IT-instituutissa. Täten esim. syksyllä 2017 LUMA-tuvassa ei voi suorittaa Matematiikka 2 –opintojaksoa, koska opintojakso on menossa 2. vuoden ryhmillä.
+Rästiopinto = opintojakso, jota on yritetty suorittaa aiemmin, mutta siitä on arvosana 0
+LUMA-tupaan pääsyn edellytys:  aiemmassa yrityksessä on täytynyt saada vähintään 1/3 opintojakson pisteistä.
+
+LUMA-tuvassa suoritetusta opintojaksosta voi saada vain arvosanan 1.
+
+Ajankohta: syksyllä 2017 perjantaisin klo 8:00 - 9:30 tilassa D430
+LUMA-tupaan ei ole ilmoittautumista, vaan sinne mennään paikalle ja keskustellaan suorituksesta opettaja Pekka Variksen kanssa
+
+2. Sovelletut matematiikat
+
+ 
