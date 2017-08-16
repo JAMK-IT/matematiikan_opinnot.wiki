@@ -16,7 +16,7 @@ LUMA-tupaan ei ole ilmoittautumista, vaan sinne mennään paikalle ja keskustell
 
 # 2. Sovelletut matematiikat
 
-Jokaisen tieto- ja viestintätekniikan opiskelijan opetussuunnitelmaan kuuluu **kaksi** sovelletun matematiikan opintojaksoa (yht.  2* 3 op = 6 op.) Opiskelija voi itse valita, mitkä sovelletun matematiikan opintojaksot hän suorittaa ja milloin. Ohjeellinen suoritusaikataulu näkyy alla olevassa taulukossa. 
+Jokaisen tieto- ja viestintätekniikan opiskelijan opetussuunnitelmaan kuuluu **kaksi** sovelletun matematiikan opintojaksoa (yht.  2* 3 op = 6 op). Opiskelija voi itse valita, mitkä sovelletun matematiikan opintojaksot hän suorittaa ja milloin. Ohjeellinen suoritusaikataulu näkyy alla olevassa taulukossa. 
 Ryhmille TTV15S1, S2, S3, S4, S5 ja S6  on opetussuunnitelmassa suunniteltu yksi sovelletun matematiikan opintojakso 3. lukuvuoden syksylle 2017. Aikataulutus on tehty niin, että halutessaan opiskelija voi opiskella myös kaksi sovelletun matematiikan opintojaksoa syksyn aikana. 
 
 | Sovelletut matematiikat, aikataulutus | 2. vuoden kevät | 3. vuoden syksy | 3. vuoden kevät |
