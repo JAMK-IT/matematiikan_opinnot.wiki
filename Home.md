@@ -29,7 +29,7 @@ Ryhmille TTV15S1, S2, S3, S4, S5 ja S6  on opetussuunnitelmassa suunniteltu yksi
 
 Alle koottu syksyn 2017 sovelletun matematiikan tarjonta. 
 
-Näet taulukosta myös kevään 2017 ja ensi kevään 2018 tarjonnan, jotta voit suunnitella, miten aikataulutat omat valintasi.
+Näet taulukosta myös menneen kevään 2017 ja ensi kevään 2018 tarjonnan, jotta voit suunnitella, miten aikataulutat omat valintasi.
 
 Sinulle riittää siis yksi sovelletun matematiikan opintojakso syksyllä, mutta saat opiskella enemmänkin, jos aikataulu sen sallii. 
 
@@ -39,4 +39,12 @@ Keväällä 2017 ollut tarjonta ohjelmisto- ja mediatekniikan ryhmille
 |:-:|:-:|
 | Vektorit ja matriisit | Vektorit ja matriisit | 
 | - | Analyyttinen geometria |
+
+**Syksyn 2017 tarjonta kaikille suuntautumisille**
+
+| JAKSO 1: viikot 34-41 (28.8. – 13.10. ) | JAKSO 2: viikot 43 -50 (23.10.-15.12) |
+|:-:|:-:|
+| Analyyttinen geometria | Todennäköisyyslaskenta | 
+| Kryptologia (1. toteutus) | Kryptologia (2. toteutus) |
+| Optimointi ja verkkomallit  kestää koko syksyn. Alkaa ti 5.9., tunnit vain tiistaisin |
 
