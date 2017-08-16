@@ -56,5 +56,17 @@ Kevään 2018 tarjonta kyberturvallisuuden ja tietoverkkotekniikan opiskelijoill
 | Vektorit ja matriisit | Vektorit ja matriisit | 
 | Sisältö vielä  avoin | |
 
+### Mitä sovelletun matematiikan opintojaksoja sinun kannattaisi opiskella? 
+
+KYBERTURVALLISUUS:  Kryptologia , Todennäköisyyslaskenta
+
+MEDIATEKNIIKKA: Vektorit ja matriisit, Analyyttinen geometria
+
+OHJELMISTOTEKNIIKKA: Vektorit ja matriisit, Analyyttinen geometria, Kryptologia
+
+TIETOVERKOT: Todennäköisyyslaskenta, Optimointi ja verkkomallit, Vektorit ja matriisit
+
+### Mihin ilmoittaudut? Ilmoittautuminen Asiossa 1.8.-10.9.2017
+
 
 
