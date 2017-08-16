@@ -33,5 +33,9 @@ Näet taulukosta myös kevään 2017 ja ensi kevään 2018 tarjonnan, jotta voit
 
 Sinulle riittää siis yksi sovelletun matematiikan opintojakso syksyllä, mutta saat opiskella enemmänkin, jos aikataulu sen sallii. 
 
-
+Keväällä 2017 ollut tarjonta ohjelmisto- ja mediatekniikan ryhmille
+| JAKSO 3: viikot 2 – 8 (9.1.-24.2.) | JAKSO 4: viikot 10 -17 (6.3. – 28.4) |
+|:-:|:-:|
+| Vektorit ja matriisit | Vektorit ja matriisit | 
+| | Analyyttinen geometria |
 
