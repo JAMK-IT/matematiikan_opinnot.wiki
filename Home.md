@@ -80,5 +80,10 @@ Kaikki vaihtoehdot mahdollisia kaikille ryhmille TTV15S1, S2, S3, S4. S5  ja S6
 | viikot 43 -50 (23.10.-15.12) | [Kryptologia (2. toteutus)](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0360&knro=&ark=&lan=f), kontaktiopetus, opettaja Sirpa Alestalo | D404 | TTZM0360.7S0V2 |
 | viikot 36 – 48 (ti 5.9. -  5.12.), **tunnit vain tiistaisin klo 14:15 – 16:45** | [Optimointi ja verkkomallit](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0330&knro=&ark=&lan=f), kontaktiopetus, opettaja Harri Varpanen | Paviljonki | TTZM0330.7S0V1 |
 
+Optimointi ja verkkomallit -opintojakson tilaksi on merkitty Paviljongin varatila, jolloin mene Paviljonkiin. Siellä ala-aulasta on opasteet käytössä olevaan tilaan. Tila ei välttämättä ole jokaisella kerralla sama, joten seuraa Paviljongin opasteita. Tila on varattu ainoastaan opetuksen ajaksi, joten sinne ei voi jäädä työskentelemään ennen tuntia tai sen päätteeksi. Tilassa on naulakko, johon voi jättää takkinsa.
+
+Jos kaipaat tämän sivun aiheista lisätietoja, ota yhteyttä sirpa.alestalo@jamk.fi .
+
+
 
 
