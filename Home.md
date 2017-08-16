@@ -1,4 +1,4 @@
-## Tällä sivulla on kootusti infoa matematiikan tukitoimista ja sovelletun matematiikan opintojaksojen toteutuksesta
+## Tällä sivulla on kootusti infoa matematiikan opiniskelun tukitoimista ja sovelletun matematiikan opintojaksojen toteutuksesta
 
 # 1. Matematiikan tuki = LUMA-tupa
 
