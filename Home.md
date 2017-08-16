@@ -20,20 +20,9 @@ Ryhmille TTV15S1, S2, S3, S4, S5 ja S6  on opetussuunnitelmassa suunniteltu yksi
 
 | Sovelletut matematiikat, aikataulutus | 2. vuoden kevät | 3. vuoden syksy | 3. vuoden kevät |
 |:-:|:-:|:-:|:-:|
-| Kyberturvallisuus  | | | |
-| Mediatekniikka  | | | |
-| Ohjelmistotekniikka  | | | |
-| Tietoverkkotekniikka  | | | |
+| Kyberturvallisuus  | | x | x |
+| Mediatekniikka  | x | x | |
+| Ohjelmistotekniikka  | x | x | |
+| Tietoverkkotekniikka  | | x | x |
 
 
-| Sovelletut matematiikat, aikataulutus 
- | 2. vuoden kevät
- |3. vuoden syksy
- |3. vuoden kevät
- |
-|:-:|:-:|:-:|:-:|
-| Kyberturvallisuus | [uusi linkki](http://mtv3.fi) | | |
-| Mediatekniikka | | | |
-| Ohjelmistotekniikka | | | |
-| Tietoverkkotekniikka | | | |
- 
