@@ -46,5 +46,15 @@ Keväällä 2017 ollut tarjonta ohjelmisto- ja mediatekniikan ryhmille
 |:-:|:-:|
 | Analyyttinen geometria | Todennäköisyyslaskenta | 
 | Kryptologia (1. toteutus) | Kryptologia (2. toteutus) |
-| Optimointi ja verkkomallit  kestää koko syksyn. Alkaa ti 5.9., tunnit vain tiistaisin |
+| Optimointi ja verkkomallit  kestää koko syksyn. | Alkaa ti 5.9., tunnit vain tiistaisin |
+
+Kevään 2018 tarjonta kyberturvallisuuden ja tietoverkkotekniikan opiskelijoille ja mahdollisille rästikurssin tekijöille
+
+| JAKSO 3 | JAKSO 4 |
+|:-:|:-:|
+| Todennäköisyyslaskenta | Analyyttinen geometria |
+| Vektorit ja matriisit | Vektorit ja matriisit | 
+| Sisältö vielä  avoin | |
+
+
 
