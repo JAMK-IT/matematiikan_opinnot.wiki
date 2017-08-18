@@ -1,6 +1,17 @@
 ## Tällä sivulla on kootusti infoa matematiikan opiskelun tukitoimista ja sovelletun matematiikan opintojaksojen toteutuksesta
 
-# 1. Matematiikan tuki = LUMA-tupa
+# 1. Matematatiikan kertaus ennen pakollisia matematiikan opintojaksoja
+
+## 1.1 Matematiikan tukiopinnot syksyllä 2017
+
+Matematiikan tukiopinnot -opintojaksolla on 3 eri toteutusta syksyllä 2017. Ennen tukiopintojen alkua järjestetään lähtötasotestit, joiden perusteella saa suosituksen osallistua tukiopintoihin
+
+* ryhmistä S3 ja S4 opiskelijat voivat osallistua toteutukseen, jossa tunnit ovat maanantaisin ja tiistaisin klo 12:15 - 13:45 tilassa D404. Opintojakso alkaa ma 4.9.
+* ryhmien S1, S2 ja S5 opiskelijat jakautuvat 2 eri toteutukseen, joiden tunnit ovat samaan aikaan keskiviikkona ja torstaina klo 8:00 - 9:30 tiloissa D404 jq D405 Jako eri toteutuksiin osallistujista ilmoitetaan sähköpostilla viimeisen testin jälkeen viimeistään pe 1.9. Opintojaksot alkavat ke 6.9.
+
+
+
+# 2. Matematiikan tuki = LUMA-tupa
 
 LUMA-tuvassa voi suorittaa sellaisia rästiopintoja matematiikassa ja fysiikassa, joita ei kyseisenä lukukautena luennoida IT-instituutissa. Täten esim. syksyllä 2017 LUMA-tuvassa ei voi suorittaa Matematiikka 2 –opintojaksoa, koska opintojakso on menossa 2. vuoden ryhmillä.
 
@@ -14,7 +25,7 @@ Ajankohta: syksyllä 2017 perjantaisin klo 8:00 - 9:30 tilassa D430
 
 LUMA-tupaan ei ole ilmoittautumista, vaan sinne mennään paikalle ja keskustellaan suorituksesta opettaja Pekka Variksen kanssa
 
-# 2. Sovelletut matematiikat
+# 3. Sovelletut matematiikat
 
 Jokaisen tieto- ja viestintätekniikan opiskelijan opetussuunnitelmaan kuuluu **kaksi** sovelletun matematiikan opintojaksoa (yht.  2* 3 op = 6 op). Opiskelija voi itse valita, mitkä sovelletun matematiikan opintojaksot hän suorittaa ja milloin. Ohjeellinen suoritusaikataulu näkyy alla olevassa taulukossa. 
 Ryhmille TTV15S1, S2, S3, S4, S5 ja S6  on opetussuunnitelmassa suunniteltu yksi sovelletun matematiikan opintojakso 3. lukuvuoden syksylle 2017. Aikataulutus on tehty niin, että halutessaan opiskelija voi opiskella myös kaksi sovelletun matematiikan opintojaksoa syksyn aikana. 
