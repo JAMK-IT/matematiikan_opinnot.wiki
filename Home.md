@@ -114,7 +114,7 @@ Kaikki vaihtoehdot mahdollisia kaikille ryhmille TTV15S1, S2, S3, S4. S5  ja S6
 
 Optimointi ja verkkomallit -opintojakson tilaksi on merkitty Paviljongin varatila. Jos osallistut tälle opintojaksolle, mene Paviljonkiin, siellä on ala-aulasta opasteet käytössä olevaan tilaan. Tila ei välttämättä ole jokaisella kerralla sama, joten seuraa Paviljongin opasteita. Tila on varattu ainoastaan opetuksen ajaksi, joten sinne ei voi jäädä työskentelemään ennen tuntia tai sen päätteeksi. Tilassa on naulakko, johon voi jättää takkinsa.
 
-Jos kaipaat tämän sivun aiheista lisätietoja, ota yhteyttä sirpa.alestalo@jamk.fi .
+Jos kaipaat tämän sivun aiheista lisätietoja, ota yhteyttä sirpa.alestalo@jamk.fi tai laita viestiä IT_matematiikat Slack-kanavalle.
 
 
 
