@@ -24,6 +24,14 @@ Testit ovat Optimassa, joten ne voi tehdä myös kotona kyseisenä aikana.
 * ryhmistä S3 ja S4 opiskelijat voivat osallistua toteutukseen, jossa tunnit ovat maanantaisin ja tiistaisin klo 12:15 - 13:45 tilassa D404. Opintojakso alkaa ma 4.9.
 * ryhmien S1, S2 ja S5 opiskelijat jakautuvat 2 eri toteutukseen, joiden tunnit ovat samaan aikaan keskiviikkona ja torstaina klo 8:00 - 9:30 tiloissa D404 jq D405 Jako eri toteutuksiin osallistujista ilmoitetaan sähköpostilla viimeisen testin jälkeen viimeistään pe 1.9. Opintojaksot alkavat ke 6.9.
 
+## 1.2. Omatoiminen kertaus MathMarketin kautta, sopii erityisesti lukiossa pitkän matematiikan lukeneille
+
+Jos et tarvitse tukiopintoja, voit kerrata omaan tahtiin matematiikan perusasioita Moodle-verkko-oppimisympäristössä. Sinne on työtilaan **MathMarket ennakkotehtävä** laadittu JAMKin ja Jyväskylän yliopiston aloittavia opiskelijoita varten kertausmateriaalia . Sopiva kertaus on kyseisen työtilan Ajokortti 1 b:n luvut 1, 2 sekä 4.1 ja 4.2.
+
+Kirjaudu JAMKin käyttäjätunnuksellasi (= JAMKin verkkotunnus) Moodleen. Katso lisäohjeet [videosta](https://www.youtube.com/watch?v=VGrzsWYuc4k)
+
+MathMarket ennakkotehtävä on auki joulukuun 2017 loppuun saakka.
+
 
 
 # 2. Matematiikan tuki = LUMA-tupa
