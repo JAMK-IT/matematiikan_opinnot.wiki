@@ -16,7 +16,7 @@ ke 30.8. klo 8:30-9:30 tila D334 **TTV17S5**
 
 to 31.8. klo 8:00-8:50 tila D421 **TTV17S1**
 
-to 31.8. klo 8:50-9:40 tila D421 **TTV17S1**
+to 31.8. klo 8:50-9:40 tila D421 **TTV17S2**
 
 Testit ovat Optimassa, joten ne voi tehdä myös kotona kyseisenä aikana.
 
