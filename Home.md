@@ -4,7 +4,22 @@
 
 ## 1.1 Matematiikan tukiopinnot syksyllä 2017
 
-Matematiikan tukiopinnot -opintojaksolla on 3 eri toteutusta syksyllä 2017. Ennen tukiopintojen alkua järjestetään lähtötasotestit, joiden perusteella saa suosituksen osallistua tukiopintoihin
+Matematiikan tukiopinnot -opintojaksolla on 3 eri toteutusta syksyllä 2017. Ennen tukiopintojen alkua järjestetään lähtötasotestit, joiden perusteella voi saada suosituksen osallistua tukiopintoihin. 
+
+Testit ovat viikolla 35 seuraavasti:
+
+ma 28.8. klo 12:00-13:00 tila D327 **TTV17S3**
+
+ma 28.8. klo 13:00-14:00 tila D327 **TTV17S4**
+
+ke 30.8. klo 8:30-9:30 tila D334 **TTV17S5**
+
+to 31.8. klo 8:00-8:50 tila D421 **TTV17S1**
+
+to 31.8. klo 8:50-9:40 tila D421 **TTV17S1**
+
+Testit ovat Optimassa, joten ne voi tehdä myös kotona kyseisenä aikana.
+
 
 * ryhmistä S3 ja S4 opiskelijat voivat osallistua toteutukseen, jossa tunnit ovat maanantaisin ja tiistaisin klo 12:15 - 13:45 tilassa D404. Opintojakso alkaa ma 4.9.
 * ryhmien S1, S2 ja S5 opiskelijat jakautuvat 2 eri toteutukseen, joiden tunnit ovat samaan aikaan keskiviikkona ja torstaina klo 8:00 - 9:30 tiloissa D404 jq D405 Jako eri toteutuksiin osallistujista ilmoitetaan sähköpostilla viimeisen testin jälkeen viimeistään pe 1.9. Opintojaksot alkavat ke 6.9.
