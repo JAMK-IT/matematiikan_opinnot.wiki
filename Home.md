@@ -40,7 +40,7 @@ LUMA-tuvassa voi suorittaa sellaisia rästiopintoja matematiikassa ja fysiikassa
 
 Rästiopinto = opintojakso, jota on yritetty suorittaa aiemmin, mutta siitä on arvosana 0
 
-LUMA-tupaan pääsyn edellytys:  aiemmassa yrityksessä on täytynyt saada vähintään 1/3 opintojakson pisteistä.
+LUMA-tupaan pääsyn edellytys:  aiemmassa yrityksessä opintojakson kokeista (tai uusinnasta) pitää olla saanut väh 25% pisteistä.
 
 LUMA-tuvassa suoritetusta opintojaksosta voi saada vain arvosanan 1.
 
