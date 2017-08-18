@@ -1,4 +1,4 @@
-## Tällä sivulla on kootusti infoa matematiikan opiskelun tukitoimista ja sovelletun matematiikan opintojaksojen toteutuksesta
+### Tällä sivulla on kootusti infoa matematiikan opiskelun tukitoimista ja sovelletun matematiikan opintojaksojen toteutuksesta
 
 # 1. Matematiikan kertaus ennen pakollisia matematiikan opintojaksoja
 
