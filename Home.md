@@ -1,6 +1,6 @@
 ## Tällä sivulla on kootusti infoa matematiikan opiskelun tukitoimista ja sovelletun matematiikan opintojaksojen toteutuksesta
 
-# 1. Matematatiikan kertaus ennen pakollisia matematiikan opintojaksoja
+# 1. Matematiikan kertaus ennen pakollisia matematiikan opintojaksoja
 
 ## 1.1 Matematiikan tukiopinnot syksyllä 2017
 
