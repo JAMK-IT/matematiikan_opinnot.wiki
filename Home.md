@@ -44,7 +44,7 @@ LUMA-tupaan pääsyn edellytys:  aiemmassa yrityksessä opintojakson kokeista (t
 
 LUMA-tuvassa suoritetusta opintojaksosta voi saada vain arvosanan 1.
 
-Ajankohta: syksyllä 2017 perjantaisin klo 8:00 - 9:30 tilassa D430
+Ajankohta: syksyllä 2017 perjantaisin 1.9. alkaen klo 8:00 - 9:30 tilassa D430 
 
 LUMA-tupaan ei ole ilmoittautumista, vaan sinne mennään paikalle ja keskustellaan suorituksesta opettaja Pekka Variksen kanssa
 
