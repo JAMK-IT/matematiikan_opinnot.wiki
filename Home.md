@@ -51,7 +51,7 @@ LUMA-tupaan ei ole ilmoittautumista, vaan sinne mennään paikalle ja keskustell
 # 3. Sovelletut matematiikat
 
 Jokaisen tieto- ja viestintätekniikan opiskelijan opetussuunnitelmaan kuuluu **kaksi** sovelletun matematiikan opintojaksoa (yht.  2* 3 op = 6 op). Opiskelija voi itse valita, mitkä sovelletun matematiikan opintojaksot hän suorittaa ja milloin. Ohjeellinen suoritusaikataulu näkyy alla olevassa taulukossa. 
-Ryhmille TTV15S1, S2, S3, S4, S5 ja S6  on opetussuunnitelmassa suunniteltu yksi sovelletun matematiikan opintojakso 3. lukuvuoden syksylle 2017. Aikataulutus on tehty niin, että halutessaan opiskelija voi opiskella myös kaksi sovelletun matematiikan opintojaksoa syksyn aikana. 
+Ryhmille TTV16S2, TTV16S3, TTV16S4, TTV15S1, TTV15S5 ja TTV15S6  on opetussuunnitelmassa suunniteltu yksi sovelletun matematiikan opintojakso keväälle 2018. Aikataulutus on tehty niin, että halutessaan opiskelija voi opiskella myös kaksi sovelletun matematiikan opintojaksoa syksyn aikana. 
 
 | Sovelletut matematiikat, aikataulutus | 2. vuoden kevät | 3. vuoden syksy | 3. vuoden kevät |
 |:-:|:-:|:-:|:-:|
@@ -62,16 +62,17 @@ Ryhmille TTV15S1, S2, S3, S4, S5 ja S6  on opetussuunnitelmassa suunniteltu yksi
 
 ### Mitä voit opiskella syksyllä 2017?
 
-Alla on koottuna syksyn 2017 sovelletun matematiikan tarjonta. Näet taulukoista myös menneen kevään 2017 ja ensi kevään 2018 tarjonnan, jotta voit suunnitella, miten aikataulutat omat valintasi.
+Alla on koottuna kevään 2018 sovelletun matematiikan tarjonta. Näet taulukoista myös menneen syksyn 2017 ja tulevan syksyn 2018 tarjonnan, jotta voit suunnitella, miten aikataulutat omat valintasi.
 
-Sinulle riittää siis yksi sovelletun matematiikan opintojakso syksyllä, mutta saat opiskella enemmänkin, jos aikataulu sen sallii. 
+Sinulle riittää siis yksi sovelletun matematiikan opintojakso keväällä, mutta saat opiskella enemmänkin, jos aikataulu sen sallii. 
 
-Keväällä 2017 ollut tarjonta ohjelmisto- ja mediatekniikan ryhmille
+Kevään 2018 tarjonta:
 
-| JAKSO 3: viikot 2 – 8 (9.1.-24.2.) | JAKSO 4: viikot 10 -17 (6.3. – 28.4) |
+| JAKSO 3: viikot 2 – 10 (8.1.-9.3.) | JAKSO 4: viikot 11 -17 (12.3. – 27.4) |
 |:-:|:-:|
-| Vektorit ja matriisit | Vektorit ja matriisit | 
-| - | Analyyttinen geometria |
+| Kryptologia | Vektorit ja matriisit | 
+| Analyyttinen geometria | Todennäköisyyslaskenta |
+| Vektorit ja matriisit (jaksot 3 ja 4, vain tiistaisin) | 
 
 **Syksyn 2017 tarjonta kaikille suuntautumisille**
 
