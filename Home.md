@@ -60,7 +60,7 @@ Ryhmille TTV16S2, TTV16S3, TTV16S4, TTV15S1, TTV15S5 ja TTV15S6  on opetussuunni
 | Ohjelmistotekniikka  | x | x | |
 | Tietoverkkotekniikka  | | x | x |
 
-### Mitä voit opiskella syksyllä 2017?
+### Mitä voit opiskella keväällä 2018?
 
 Alla on koottuna kevään 2018 sovelletun matematiikan tarjonta. Näet taulukoista myös menneen syksyn 2017 ja tulevan syksyn 2018 tarjonnan, jotta voit suunnitella, miten aikataulutat omat valintasi.
 
@@ -74,21 +74,14 @@ Kevään 2018 tarjonta:
 | Analyyttinen geometria | Todennäköisyyslaskenta |
 | Vektorit ja matriisit (jaksot 3 ja 4, vain tiistaisin) | 
 
-**Syksyn 2017 tarjonta kaikille suuntautumisille**
+**Sovelletut matematiikat: syksyn tarjonta**
 
-| JAKSO 1: viikot 34-41 (28.8. – 13.10. ) | JAKSO 2: viikot 43 -50 (23.10.-15.12) |
+| JAKSO 1:  | JAKSO 2: |
 |:-:|:-:|
 | Analyyttinen geometria | Todennäköisyyslaskenta | 
 | Kryptologia (1. toteutus) | Kryptologia (2. toteutus) |
-| Optimointi ja verkkomallit  kestää koko syksyn. | Alkaa ti 5.9., tunnit vain tiistaisin |
+| Optimointi ja verkkomallit  kestää koko syksyn. |  |
 
-Kevään 2018 tarjonta kyberturvallisuuden ja tietoverkkotekniikan opiskelijoille ja mahdollisille rästikurssin tekijöille
-
-| JAKSO 3 | JAKSO 4 |
-|:-:|:-:|
-| Todennäköisyyslaskenta | Analyyttinen geometria |
-| Vektorit ja matriisit | Vektorit ja matriisit | 
-| Kryptologia| |
 
 ### Mitä sovelletun matematiikan opintojaksoja sinun kannattaisi opiskella? 
 
@@ -100,17 +93,17 @@ OHJELMISTOTEKNIIKKA: Vektorit ja matriisit, Analyyttinen geometria, Kryptologia
 
 TIETOVERKOT: Todennäköisyyslaskenta, Optimointi ja verkkomallit, Vektorit ja matriisit
 
-### Mihin ilmoittaudut? Ilmoittautuminen Asiossa 1.8.-10.9.2017
+### Mihin ilmoittaudut? Ilmoittautuminen Asiossa 1.-30.11.2017 ja 2.-14.1.2018
 
-Kaikki vaihtoehdot mahdollisia kaikille ryhmille TTV15S1, S2, S3, S4. S5  ja S6
+Kaikki vaihtoehdot mahdollisia kaikille ryhmille TTV16S2, TTV16S3, TTV16S4, TTV15S1, TTV15S5 ja TTV15S6
 
 
-| Vaihtoehdot | Tunnit ma 14:15 – 16:45  ja ti 14:15 – 16:45 | Tila | Ilmoittaudu toteutukseen |
+| Vaihtoehdot | Tunnit ti 14:15 – 16:45  ja ke 14:15 – 16:45 | Tila | Ilmoittaudu toteutukseen |
 |:-:|:-:|:-:|:-:|
-| viikot 35-41 (28.8. – 13.10.) | [Analyyttinen geometria](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0350&knro=&ark=&lan=f), kontaktiopetus, opettaja Pekka Varis | D405 | TTZM0350.7S0V1 |
-| viikot 35-41 (28.8. – 13.10.) | [Kryptologia (1. toteutus)](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0360&knro=&ark=&lan=f), kontaktiopetus, opettaja Sirpa Alestalo | D404 | TTZM0360.7S0V1 |
-| viikot 43 -50 (23.10.-15.12) | [Todennäköisyyslaskenta](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0320&knro=&ark=&lan=f) , kontaktiopetus, opettaja Pekka Varis| D405 | TTZM0320.7S0V1 
-| viikot 43 -50 (23.10.-15.12) | [Kryptologia (2. toteutus)](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0360&knro=&ark=&lan=f), kontaktiopetus, opettaja Sirpa Alestalo | D404 | TTZM0360.7S0V2 |
+| viikot 2 – 10 (8.1.-9.3.) | [Analyyttinen geometria](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0350&knro=&ark=&lan=f), kontaktiopetus, opettaja Pekka Varis | D405 | TTZM0350.8K0V1 |
+| viikot 2 – 10 (8.1.-9.3.) | [Kryptologia](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0360&knro=&ark=&lan=f), kontaktiopetus, opettaja Sirpa Alestalo | D404 | TTZM0360.8K0V1 |
+| viikot 11 -17 (12.3. – 27.4) | [Todennäköisyyslaskenta](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0320&knro=&ark=&lan=f) , kontaktiopetus, opettaja Pekka Varis| D405 | TTZM0320.8K0V1 
+| viikot 11 -17 (12.3. – 27.4) | [Vektorit ja matriisit](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0340&knro=&ark=&lan=f), kontaktiopetus, opettaja Sirpa Alestalo | D404 | TTZM0360.7S0V2 |
 | viikot 36 – 48 (ti 5.9. -  5.12.), **tunnit vain tiistaisin klo 14:15 – 16:45** | [Optimointi ja verkkomallit](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0330&knro=&ark=&lan=f), kontaktiopetus, opettaja Harri Varpanen | Paviljonki | TTZM0330.7S0V1 |
 
 Optimointi ja verkkomallit -opintojakson tilaksi on merkitty Paviljongin varatila. Jos osallistut tälle opintojaksolle, mene Paviljonkiin, siellä on ala-aulasta opasteet käytössä olevaan tilaan. Tila ei välttämättä ole jokaisella kerralla sama, joten seuraa Paviljongin opasteita. Tila on varattu ainoastaan opetuksen ajaksi, joten sinne ei voi jäädä työskentelemään ennen tuntia tai sen päätteeksi. Tilassa on naulakko, johon voi jättää takkinsa.
