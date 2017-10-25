@@ -100,11 +100,11 @@ Kaikki vaihtoehdot mahdollisia kaikille ryhmille TTV16S2, TTV16S3, TTV16S4, TTV1
 
 | Vaihtoehdot | Tunnit ti 14:15 – 16:45  ja ke 14:15 – 16:45 | Tila | Ilmoittaudu toteutukseen |
 |:-:|:-:|:-:|:-:|
-| viikot 2 – 10 (8.1.-9.3.) | [Analyyttinen geometria](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0350&knro=&ark=&lan=f), kontaktiopetus, opettaja Pekka Varis | D405 | TTZM0350.8K0V1 |
-| viikot 2 – 10 (8.1.-9.3.) | [Kryptologia](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0360&knro=&ark=&lan=f), kontaktiopetus, opettaja Sirpa Alestalo | D404 | TTZM0360.8K0V1 |
-| viikot 11 -17 (12.3. – 27.4) | [Todennäköisyyslaskenta](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0320&knro=&ark=&lan=f) , kontaktiopetus, opettaja Pekka Varis| D405 | TTZM0320.8K0V1 
-| viikot 11 -17 (12.3. – 27.4) | [Vektorit ja matriisit](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0340&knro=&ark=&lan=f), kontaktiopetus, opettaja Sirpa Alestalo | D404 | TTZM0360.7S0V2 |
-| viikot 36 – 48 (ti 5.9. -  5.12.), **tunnit vain tiistaisin klo 14:15 – 16:45** | [Optimointi ja verkkomallit](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0330&knro=&ark=&lan=f), kontaktiopetus, opettaja Harri Varpanen | Paviljonki | TTZM0330.7S0V1 |
+| viikot 2 – 10 (8.1.-9.3.) | [Analyyttinen geometria](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0350&knro=&ark=&lan=f), kontaktiopetus, opettaja Pekka Varis | D405 | TTZM0350. |
+| viikot 2 – 10 (8.1.-9.3.) | [Kryptologia](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0360&knro=&ark=&lan=f), kontaktiopetus, opettaja Sirpa Alestalo | D404 | TTZM0360. |
+| viikot 11 -17 (12.3. – 27.4) | [Todennäköisyyslaskenta](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0320&knro=&ark=&lan=f) , kontaktiopetus, opettaja Pekka Varis| D405 | TTZM0320. 
+| viikot 11 -17 (12.3. – 27.4) | [Vektorit ja matriisit](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0340&knro=&ark=&lan=f), kontaktiopetus, opettaja Sirpa Alestalo | D404 |  |
+| viikot 2 -17 (8.1. – 27.4), **tunnit vain tiistaisin klo 14:15 – 16:45** | [Vektorit ja matriisit](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0340&knro=&ark=&lan=f), kontaktiopetus, opettaja Harri Varpanen | | |
 
 Optimointi ja verkkomallit -opintojakson tilaksi on merkitty Paviljongin varatila. Jos osallistut tälle opintojaksolle, mene Paviljonkiin, siellä on ala-aulasta opasteet käytössä olevaan tilaan. Tila ei välttämättä ole jokaisella kerralla sama, joten seuraa Paviljongin opasteita. Tila on varattu ainoastaan opetuksen ajaksi, joten sinne ei voi jäädä työskentelemään ennen tuntia tai sen päätteeksi. Tilassa on naulakko, johon voi jättää takkinsa.
 
