@@ -95,7 +95,8 @@ TIETOVERKOT: Todennäköisyyslaskenta, Optimointi ja verkkomallit, Vektorit ja m
 
 ### Mihin ilmoittaudut? Ilmoittautuminen Asiossa 1.-30.11.2017 ja 2.-14.1.2018
 
-Kaikki vaihtoehdot mahdollisia kaikille ryhmille TTV16S2, TTV16S3, TTV16S4, TTV15S1, TTV15S5 ja TTV15S6
+Kaikki vaihtoehdot mahdollisia kaikille ryhmille TTV16S2, TTV16S3, TTV16S4, TTV15S1, TTV15S5 ja TTV15S6.
+ILMOITTAUDU VAIN YHDELLE TAI MAX. KAHDELLE OPINTOJAKSOLLE. Huomioi toteutusaikataulu! 
 
 
 | Vaihtoehdot | Tunnit ti 14:15 – 16:45  ja ke 14:15 – 16:45 | Tila | Ilmoittaudu toteutukseen |
