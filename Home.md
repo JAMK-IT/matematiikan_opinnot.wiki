@@ -100,11 +100,11 @@ Kaikki vaihtoehdot mahdollisia kaikille ryhmille TTV16S2, TTV16S3, TTV16S4, TTV1
 
 | Vaihtoehdot | Tunnit ti 14:15 – 16:45  ja ke 14:15 – 16:45 | Tila | Ilmoittaudu toteutukseen |
 |:-:|:-:|:-:|:-:|
-| viikot 2 – 10 (8.1.-9.3.) | [Analyyttinen geometria](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0350&knro=&ark=&lan=f), kontaktiopetus, opettaja Pekka Varis | D405 | TTZM0350. |
-| viikot 2 – 10 (8.1.-9.3.) | [Kryptologia](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0360&knro=&ark=&lan=f), kontaktiopetus, opettaja Sirpa Alestalo | D404 | TTZM0360. |
-| viikot 11 -17 (12.3. – 27.4) | [Todennäköisyyslaskenta](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0320&knro=&ark=&lan=f) , kontaktiopetus, opettaja Pekka Varis| D405 | TTZM0320. 
-| viikot 11 -17 (12.3. – 27.4) | [Vektorit ja matriisit](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0340&knro=&ark=&lan=f), kontaktiopetus, opettaja Sirpa Alestalo | D404 |  |
-| viikot 2 -17 (8.1. – 27.4), **tunnit vain tiistaisin klo 14:15 – 16:45** | [Vektorit ja matriisit](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0340&knro=&ark=&lan=f), kontaktiopetus, opettaja Harri Varpanen | | |
+| viikot 2 – 10 (8.1.-9.3.) | [Analyyttinen geometria](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0350&knro=&ark=&lan=f), kontaktiopetus, opettaja Pekka Varis | D405 | TTZM0350.8K0V1 |
+| viikot 2 – 10 (8.1.-9.3.) | [Kryptologia](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0360&knro=&ark=&lan=f), kontaktiopetus, opettaja Sirpa Alestalo | D404 | TTZM0360.8K0V1 |
+| viikot 11 -17 (12.3. – 27.4) | [Todennäköisyyslaskenta](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0320&knro=&ark=&lan=f) , kontaktiopetus, opettaja Pekka Varis| D405 | TTZM0320.8K0V1
+| viikot 11 -17 (12.3. – 27.4) | [Vektorit ja matriisit](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0340&knro=&ark=&lan=f), kontaktiopetus, opettaja Sirpa Alestalo | D404 | TTZM0340.8K0V2 |
+| viikot 2 -17 (8.1. – 27.4), **tunnit vain tiistaisin klo 14:15 – 16:45** | [Vektorit ja matriisit](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0340&knro=&ark=&lan=f), kontaktiopetus, opettaja Harri Varpanen |D334 | TTZM0340.8K0V1|
 
 
 Jos kaipaat tämän sivun aiheista lisätietoja, ota yhteyttä sirpa.alestalo@jamk.fi tai laita viestiä IT_matematiikka Slack-kanavalle.
