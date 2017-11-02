@@ -36,7 +36,7 @@ MathMarket ennakkotehtävä on auki joulukuun 2017 loppuun saakka.
 
 # 2. Matematiikan tuki myöhemmin = LUMA-tupa
 
-LUMA-tuvassa voi suorittaa sellaisia rästiopintoja matematiikassa ja fysiikassa, joita ei kyseisenä lukukautena luennoida IT-instituutissa. Täten esim. syksyllä 2017 LUMA-tuvassa ei voi suorittaa Matematiikka 2 –opintojaksoa, koska opintojakso on menossa 2. vuoden ryhmillä. Huom! LUMA-tuvassa ei voi suorittaa sovelletun matematiikan opintojaksoja.
+LUMA-tuvassa voi suorittaa sellaisia rästiopintoja matematiikassa ja fysiikassa, joita ei kyseisenä lukukautena luennoida IT-instituutissa. Täten esim. keväällä 2018 LUMA-tuvassa ei voi suorittaa Matematiikka 1 –opintojaksoa, koska opintojakso on menossa 1. vuoden ryhmillä. Huom! LUMA-tuvassa ei voi suorittaa sovelletun matematiikan opintojaksoja.
 
 Rästiopinto = opintojakso, jota on yritetty suorittaa aiemmin, mutta siitä on arvosana 0
 
@@ -44,7 +44,7 @@ LUMA-tupaan pääsyn edellytys:  aiemmassa yrityksessä opintojakson kokeista (t
 
 LUMA-tuvassa suoritetusta opintojaksosta voi saada vain arvosanan 1.
 
-Ajankohta: syksyllä 2017 perjantaisin 1.9. alkaen klo 8:00 - 9:30 tilassa D430 
+Ajankohta: keväällä 2018 perjantaisin 12.1. alkaen klo 8:00 - 9:30 tilassa D430 
 
 LUMA-tupaan ei ole ilmoittautumista, vaan sinne mennään paikalle ja keskustellaan suorituksesta opettaja Pekka Variksen kanssa
 
