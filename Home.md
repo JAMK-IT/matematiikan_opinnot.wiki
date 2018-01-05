@@ -70,9 +70,9 @@ Kevään 2018 tarjonta:
 
 | JAKSO 3: viikot 2 – 10 (8.1.-9.3.) | JAKSO 4: viikot 11 -17 (12.3. – 27.4) |
 |:-:|:-:|
-| Kryptologia | Vektorit ja matriisit | 
+| Kryptologia | Vektorit ja matriisit (2 TOTEUTUSTA RINNAKKAIN) | 
 | Analyyttinen geometria | Todennäköisyyslaskenta |
-| Vektorit ja matriisit (jaksot 3 ja 4, vain tiistaisin) | 
+
 
 **Sovelletut matematiikat: syksyn tarjonta**
 
@@ -105,7 +105,7 @@ ILMOITTAUDU VAIN YHDELLE TAI MAX. KAHDELLE OPINTOJAKSOLLE. Huomioi toteutusaikat
 | viikot 2 – 10 (8.1.-9.3.) | [Kryptologia](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0360&knro=&ark=&lan=f), kontaktiopetus, opettaja Sirpa Alestalo | D404 | TTZM0360.8K0V1 |
 | viikot 11 -17 (12.3. – 27.4.) | [Todennäköisyyslaskenta](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0320&knro=&ark=&lan=f) , kontaktiopetus, opettaja Pekka Varis| D405 | TTZM0320.8K0V1
 | viikot 11 -17 (12.3. – 27.4.) | [Vektorit ja matriisit](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0340&knro=&ark=&lan=f), kontaktiopetus, opettaja Sirpa Alestalo | D404 | TTZM0340.8K0V2 |
-| viikot 2 -17 (8.1. – 27.4.), **tunnit vain tiistaisin klo 14:15 – 16:45** **EI TOTEUDU!**| [Vektorit ja matriisit](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0340&knro=&ark=&lan=f), kontaktiopetus, opettaja Harri Varpanen |D334 | TTZM0340.8K0V1|
+| viikot 2 -17 (8.1. – 27.4.), **tunnit vain tiistaisin klo 14:15 – 16:45** **EI TOTEUDU!** **TÄMÄKIN TOTEUTUS VIIKOILLA  11 -17 (12.3. – 27.4.)**| [Vektorit ja matriisit](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTZM0340&knro=&ark=&lan=f), kontaktiopetus, opettaja Harri Varpanen |D334 | TTZM0340.8K0V1|
 
 
 Jos kaipaat tämän sivun aiheista lisätietoja, ota yhteyttä sirpa.alestalo@jamk.fi tai laita viestiä IT_matematiikka Slack-kanavalle.
